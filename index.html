@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrightBulb NG — Rechargeable LED Bulbs & Solar Charging in Nigeria</title>
+  <meta name="description" content="BrightBulb NG brings rechargeable LED bulbs and solar-charged power packs to Nigerian Bands D/E communities. Affordable light, safer nights, less kerosene.">
+  <meta property="og:title" content="BrightBulb NG — Rechargeable LED Bulbs & Solar Charging">
+  <meta property="og:description" content="Affordable rechargeable lighting and solar charging for homes with limited grid power in Nigeria.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="hero.png">
+  <link rel="icon" href="hero.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Nav -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#hero">Bright<span>Bulb</span> NG</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#problem">The Problem</a>
+        <a href="#solution">Solution</a>
+        <a href="#how">How It Works</a>
+        <a href="#impact">Impact</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-nav btn-nav-desktop" href="#contact">Get Involved</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <p class="eyebrow">Rechargeable bulbs &amp; lights for Bands D &amp; E communities in Nigeria</p>
+        <h1 class="hero-slider">
+          <span id="heroLine1">Bright light.</span><br>
+          <span class="accent" id="heroLine2">Rechargeable power.</span><br>
+          <span id="heroLine3">Every night.</span>
+        </h1>
+        <p class="hero-lead">
+          Bring home reliable illumination with rechargeable LED bulbs and portable power packs. No more darkness when the grid drops — charge by day, light your home by night.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Partner With Us</a>
+          <a class="btn btn-secondary" href="#solution">See the Solution</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>4–8 hrs</strong>
+            <span>Daily grid power in Bands D/E</span>
+          </div>
+          <div class="stat">
+            <strong>~₦0.20/day</strong>
+            <span>Affordable battery rental (target)</span>
+          </div>
+          <div class="stat">
+            <strong>200 homes</strong>
+            <span>Pilot reach goal</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <a class="hero-image-link" href="hero.png" target="_blank" download="BrightBulb-hero.png" aria-label="Open hero image (download or view full size)">
+          <img src="hero.png" alt="BrightBulb promotional image" decoding="async">
+        </a>
+        <div class="hero-visual-badge">
+          <span class="badge-dot"></span>
+          Solar-charged rechargeable bulbs
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who we serve -->
+  <section class="section section-serve" id="serve">
+    <div class="container serve-inner">
+      <div class="serve-content">
+        <div class="section-label">Who We Serve</div>
+        <h2 class="section-title">Built for communities living with limited grid power.</h2>
+        <p class="section-intro">We focus on Nigerian households in <strong>Bands D and E</strong> areas that receive only 4–8 hours of electricity daily. Our pilot model is designed for low-income neighborhoods where kerosene and candles are still common — starting with community hubs that are easy to reach on foot.</p>
+      </div>
+      <div class="serve-tags">
+        <span class="serve-tag">Bands D &amp; E (Nigeria)</span>
+        <span class="serve-tag">Low-income households</span>
+        <span class="serve-tag">Students &amp; small businesses</span>
+        <span class="serve-tag">Community hubs (schools, churches, town halls)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section class="section section-problem" id="problem">
+    <div class="container">
+      <div class="section-label">The Reality</div>
+      <h2 class="section-title">Power poverty is not a choice — it’s a system.</h2>
+      <p class="section-intro">
+        In Nigeria’s Band D/E areas, families pay for electricity they rarely receive. The result is health risks, lost income, and children studying by dangerous flames.
+      </p>
+      <div class="card-grid">
+        <div class="info-card">
+          <div class="info-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>Health at risk</h3>
+          <p>No reliable power to refrigerate medicines, plus smoke from kerosene lamps causes respiratory illness.</p>
+        </div>
+        <div class="info-card">
+          <div class="info-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <h3>Education interrupted</h3>
+          <p>Children can’t study after dark and struggle to charge phones or devices for learning.</p>
+        </div>
+        <div class="info-card">
+          <div class="info-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          </div>
+          <h3>Income lost</h3>
+          <p>Tailors, barbers, and food vendors lose customers and earnings every time the lights go out.</p>
+        </div>
+        <div class="info-card">
+          <div class="info-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Safety hazards</h3>
+          <p>Candles and kerosene cause fires and breathing problems — especially dangerous for children.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solution -->
+  <section class="section section-solution" id="solution">
+    <div class="container solution-grid">
+      <div class="solution-content">
+        <div class="section-label">Our Solution</div>
+        <h2 class="section-title">A community solar hub that pays for itself.</h2>
+        <p class="section-intro">
+          We install a solar-powered charging station with portable battery packs. Families rent clean, reliable power for light and phone charging — at a price designed for low-income households.
+        </p>
+        <ul class="check-list">
+          <li>
+            <span class="check-icon" aria-hidden="true">✓</span>
+            <div><strong>Solar array + battery bank</strong> at a trusted community location (school, church, town hall).</div>
+          </li>
+          <li>
+            <span class="check-icon" aria-hidden="true">✓</span>
+            <div><strong>Rechargeable bulb &amp; battery rentals</strong> — take home bright LED light and USB charging every day.</div>
+          </li>
+          <li>
+            <span class="check-icon" aria-hidden="true">✓</span>
+            <div><strong>Local operator</strong> trained to manage charging, rentals, and basic upkeep.</div>
+          </li>
+          <li>
+            <span class="check-icon" aria-hidden="true">✓</span>
+            <div><strong>Sustainable model</strong> — small rental fees fund maintenance and growth.</div>
+          </li>
+        </ul>
+      </div>
+      <div class="solution-panel">
+        <div class="system-diagram" title="Hover to see the bulb light up">
+          <p class="diagram-label">How the system flows</p>
+          <svg viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg" aria-label="Schematic: solar charges hub, hub powers rechargeable bulbs">
+            <defs>
+              <filter id="bulbGlow" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="3" result="blur"/>
+                <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+            <!-- Solar -->
+            <rect x="10" y="35" width="70" height="50" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+            <circle cx="45" cy="55" r="14" fill="#f59e0b"/>
+            <line x1="45" y1="36" x2="45" y2="30" stroke="#f59e0b" stroke-width="2"/>
+            <line x1="45" y1="80" x2="45" y2="74" stroke="#f59e0b" stroke-width="2"/>
+            <line x1="26" y1="55" x2="20" y2="55" stroke="#f59e0b" stroke-width="2"/>
+            <line x1="70" y1="55" x2="64" y2="55" stroke="#f59e0b" stroke-width="2"/>
+            <text x="45" y="100" text-anchor="middle" font-size="10" fill="#57534e" font-family="DM Sans, sans-serif">Solar</text>
+            <!-- Arrow -->
+            <line x1="82" y1="60" x2="118" y2="60" stroke="#92400e" stroke-width="2" marker-end="url(#arrowhead)"/>
+            <!-- Hub/Battery -->
+            <rect x="122" y="30" width="76" height="60" rx="6" fill="#fff" stroke="#f59e0b" stroke-width="2"/>
+            <rect x="135" y="45" width="20" height="30" rx="2" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/>
+            <rect x="165" y="45" width="20" height="30" rx="2" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/>
+            <text x="160" y="100" text-anchor="middle" font-size="10" fill="#57534e" font-family="DM Sans, sans-serif">Hub &amp; Battery</text>
+            <!-- Arrow -->
+            <line x1="200" y1="60" x2="236" y2="60" stroke="#92400e" stroke-width="2"/>
+            <!-- Bulb (hover target) -->
+            <g class="diagram-bulb" transform="translate(250, 20)">
+              <circle cx="30" cy="35" r="22" fill="#e7e5e4" stroke="#a8a29e" stroke-width="2"/>
+              <rect x="20" y="55" width="20" height="12" rx="2" fill="#a8a29e"/>
+              <line x1="30" y1="8" x2="30" y2="2" stroke="#a8a29e" stroke-width="2"/>
+              <text x="30" y="90" text-anchor="middle" font-size="10" fill="#57534e" font-family="DM Sans, sans-serif">Bulbs</text>
+            </g>
+            <defs>
+              <marker id="arrowhead" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+                <polygon points="0 0, 8 3, 0 6" fill="#92400e"/>
+              </marker>
+            </defs>
+          </svg>
+          <p class="diagram-hint">Hover over the diagram to light the bulb</p>
+          <p class="diagram-summary">Summary: Solar panels charge the hub/battery by day; the hub supplies power to rechargeable LED bulbs and packs for safe, affordable light at night.</p>
+          <!-- Summary instruction: This schematic shows the flow — Sun/Solar → Hub & Battery → Rechargeable Bulbs. Hover to visualize the lit bulb state. -->
+        </div>
+        <div class="panel-card">
+          <h3>What a household gets</h3>
+          <div class="panel-item">
+            <span class="panel-num">01</span>
+            <div>
+              <strong>Rechargeable LED bulbs</strong>
+              <p>Bright, long-lasting light for studying, cooking, and evenings.</p>
+            </div>
+          </div>
+          <div class="panel-item">
+            <span class="panel-num">02</span>
+            <div>
+              <strong>Rechargeable power pack</strong>
+              <p>Charge phones and small devices when the grid is out.</p>
+            </div>
+          </div>
+          <div class="panel-item">
+            <span class="panel-num">03</span>
+            <div>
+              <strong>Safer, cleaner nights</strong>
+              <p>No kerosene fumes or candle fires — just reliable light.</p>
+            </div>
+          </div>
+          <div class="panel-note">
+            Target rental: <strong>~$0.20/day</strong> (subsidized), managed locally.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section section-how" id="how">
+    <div class="container">
+      <div class="section-label center">How It Works</div>
+      <h2 class="section-title center">Simple for families. Sustainable for communities.</h2>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Charge at the hub</h3>
+          <p>Solar panels recharge battery packs and power the station every sunny day.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Rent &amp; take home</h3>
+          <p>Families collect rechargeable LED bulbs and a power pack for the evening.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Return &amp; recharge</h3>
+          <p>Bring packs back to be recharged. Small daily fees keep lights on for everyone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact -->
+  <section class="section section-impact" id="impact">
+    <div class="container impact-grid">
+      <div>
+        <div class="section-label">Impact Goals</div>
+        <h2 class="section-title">More than light — a pathway out of energy poverty.</h2>
+        <p class="section-intro">
+          This pilot proves affordable solar can work in Band D/E communities — then scales to hundreds of neighborhoods across Nigeria.
+        </p>
+      </div>
+      <div class="impact-list">
+        <div class="impact-item">
+          <strong>200 households</strong>
+          <span>Targeted with reliable evening power in the pilot.</span>
+        </div>
+        <div class="impact-item">
+          <strong>Less kerosene</strong>
+          <span>Reduce fumes, fire risk, and recurring fuel costs.</span>
+        </div>
+        <div class="impact-item">
+          <strong>Local jobs</strong>
+          <span>Train a community operator to run and maintain the hub.</span>
+        </div>
+        <div class="impact-item">
+          <strong>Replicable model</strong>
+          <span>Designed to expand to other underserved communities.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section section-testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-label center">Testimonials</div>
+      <h2 class="section-title center">What families and partners say</h2>
+      <div class="testimonial-grid">
+        <blockquote class="testimonial-card">
+          <p>“Before, my children studied by candlelight. With rechargeable bulbs from the hub, they can read safely every evening.”</p>
+          <cite>— Community member, pilot area (placeholder)</cite>
+        </blockquote>
+        <blockquote class="testimonial-card">
+          <p>“As a small vendor, losing power meant losing sales. Affordable evening light helps me serve customers longer.”</p>
+          <cite>— Small business owner (placeholder)</cite>
+        </blockquote>
+        <blockquote class="testimonial-card">
+          <p>“This model is practical: solar by day, charged bulbs by night, and the community runs it.”</p>
+          <cite>— Community leader (placeholder)</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners -->
+  <section class="section section-partners" id="partners">
+    <div class="container partners-inner">
+      <div class="section-label center">Partners &amp; Supporters</div>
+      <p class="partners-note">We welcome partnerships with NGOs, funders, community leaders, and local businesses. <strong>Your logo or name can appear here.</strong></p>
+      <div class="partners-logos">
+        <span class="partner-placeholder">Community Groups</span>
+        <span class="partner-placeholder">Local NGOs</span>
+        <span class="partner-placeholder">Energy Partners</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-faq" id="faq">
+    <div class="container">
+      <div class="section-label center">FAQ</div>
+      <h2 class="section-title center">Common questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How much does it cost to rent?</h3>
+          <p>Our target is about <strong>₦300–₦500 per day</strong> (subsidized), depending on the pack and local costs. Final pricing is set with the community to stay affordable.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How do I rent and return?</h3>
+          <p>Visit the community hub (e.g. school, church, or town hall), pick up a charged rechargeable LED bulb kit/power pack in the evening, and return it the next day to be recharged by solar power.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Are rechargeable bulbs safe?</h3>
+          <p>Yes. LED bulbs and certified battery packs are safer than kerosene lamps or candles — no open flame, less smoke, and lower fire risk when used as directed.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How long do they last?</h3>
+          <p>A typical pack can power LED bulbs and phone charging for several hours per night. Exact runtime depends on the battery size and usage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section-cta" id="contact">
+    <div class="container cta-inner">
+      <div class="cta-content">
+        <div class="section-label">Get Involved</div>
+        <h2 class="section-title">Help bring reliable power to families who need it most.</h2>
+        <p class="section-intro">
+          Whether you’re a funder, NGO, community leader, or supporter — let’s work together to turn reliable electricity from a privilege into a reality.
+        </p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="demoRequestBtn" type="button">Request a Demo</button>
+          <button class="btn btn-secondary" id="bringCommunityBtn" type="button">Bring this to my community</button>
+        </div>
+      </div>
+      <div class="cta-card">
+        <h3>Contact us</h3>
+        <p class="cta-note">We’ll respond as soon as possible. Replace placeholders with your real details.</p>
+        <div class="cta-details">
+          <div class="cta-row">
+            <span class="cta-label">Email</span>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=techhavenglobalservices@gmail.com" target="_blank" rel="noopener noreferrer">techhavenglobalservices@gmail.com</a>
+          </div>
+          <div class="cta-row">
+            <span class="cta-label">Phone</span>
+            <a href="tel:+2348162387996">+234 816 238 7996</a>
+          </div>
+          <div class="cta-row">
+            <span class="cta-label">WhatsApp</span>
+            <a href="https://wa.me/message/A7KTNKEET3GVP1" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
+          </div>
+          <div class="cta-row">
+            <span class="cta-label">Location</span>
+            <span>Nigeria (Band D/E communities)</span>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label for="cf-name">Name</label>
+          <input id="cf-name" name="name" type="text" placeholder="Your name" required>
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="body" rows="3" placeholder="Tell us how you'd like to help or partner..." required></textarea>
+          <button class="btn btn-primary btn-full" type="submit">Send Email</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#hero">Bright<span>Bulb</span> NG</a>
+        <p>Rechargeable LED bulbs and solar charging for brighter, safer homes in Nigeria.</p>
+        <p class="footer-company">A project by <strong>TechHaven Global Service</strong></p>
+      </div>
+      <div class="footer-links">
+        <a href="#problem">Problem</a>
+        <a href="#solution">Solution</a>
+        <a href="#how">How It Works</a>
+        <a href="#impact">Impact</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://www.youtube.com/@TechHaven_GS" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://linktr.ee/Techhaven_GS" target="_blank" rel="noopener noreferrer">Linktree</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 BrightBulb NG — by TechHaven Global Service. Pilot project for rechargeable LED lighting in Nigerian Band D/E communities.</p>
+    </div>
+  </footer>
+  <script>
+    (function() {
+      var toggle = document.getElementById('navToggle');
+      var links = document.getElementById('navLinks');
+      if (toggle && links) {
+        toggle.addEventListener('click', function() {
+          var isOpen = links.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+        links.querySelectorAll('a').forEach(function(a) {
+          a.addEventListener('click', function() {
+            links.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+      var contactForm = document.getElementById('contactForm');
+      if (contactForm) {
+        contactForm.addEventListener('submit', function(e) {
+          e.preventDefault();
+          var now = new Date();
+          var input = now.toISOString() + '|' + Math.random().toString(36).slice(2) + '|' + (navigator.userAgent || '');
+          var hash = 5381;
+          for (var i = 0; i < input.length; i++) {
+            hash = ((hash << 5) + hash) + input.charCodeAt(i);
+            hash = hash >>> 0;
+          }
+          var trackingId = ('000000000' + hash.toString(16)).slice(-9).toUpperCase();
+          var name = (document.getElementById('cf-name').value || '').trim();
+          var body = (document.getElementById('cf-message').value || '').trim();
+          var fullBody = 'Tracking ID: ' + trackingId + '\nSubmitted: ' + now.toLocaleString() + '\n\nName: ' + name + '\n\n' + body;
+          var url = 'https://mail.google.com/mail/?view=cm&fs=1&to=techhavenglobalservices@gmail.com&su=' + encodeURIComponent('Website Inquiry [' + trackingId + ']') + '&body=' + encodeURIComponent(fullBody);
+          window.open(url, '_blank');
+        });
+      }
+      var demoBtn = document.getElementById('demoRequestBtn');
+      if (demoBtn) {
+        demoBtn.addEventListener('click', function(e) {
+          e.preventDefault();
+          var now = new Date();
+          var input = now.toISOString() + '|' + Math.random().toString(36).slice(2) + '|' + (navigator.userAgent || '');
+          var hash = 5381;
+          for (var i = 0; i < input.length; i++) {
+            hash = ((hash << 5) + hash) + input.charCodeAt(i);
+            hash = hash >>> 0;
+          }
+          var trackingId = ('000000000' + hash.toString(16)).slice(-9).toUpperCase();
+          var body = 'Hello TechHaven Global Service,\n\nI would like to request a demo of BrightBulb NG (rechargeable LED bulbs / solar charging solution).\n\nTracking ID: ' + trackingId + '\nSubmitted: ' + now.toLocaleString() + '\n\nPlease find my details below:\n- Full Name: \n- Phone Number: \n- Email: \n- Location (City/State, Nigeria): \n- Community/Area: \n- Organization (if any): \n- How many households do you represent?: \n- Briefly describe your need: \n\nThank you.';
+          var url = 'https://mail.google.com/mail/?view=cm&fs=1&to=techhavenglobalservices@gmail.com&su=' + encodeURIComponent('Request a Demo [' + trackingId + ']') + '&body=' + encodeURIComponent(body);
+          window.open(url, '_blank');
+        });
+      }
+      var bringBtn = document.getElementById('bringCommunityBtn');
+      if (bringBtn) {
+        bringBtn.addEventListener('click', function(e) {
+          e.preventDefault();
+          var now = new Date();
+          var input = now.toISOString() + '|' + Math.random().toString(36).slice(2) + '|' + (navigator.userAgent || '');
+          var hash = 5381;
+          for (var i = 0; i < input.length; i++) {
+            hash = ((hash << 5) + hash) + input.charCodeAt(i);
+            hash = hash >>> 0;
+          }
+          var trackingId = ('000000000' + hash.toString(16)).slice(-9).toUpperCase();
+          var body = 'Hello TechHaven Global Service,\n\nI would like to bring BrightBulb NG to my community.\n\nTracking ID: ' + trackingId + '\nSubmitted: ' + now.toLocaleString() + '\n\nPlease find my details below:\n- Full Name: \n- Phone Number: \n- Email: \n- Location (City/State, Nigeria): \n- Community/Area name: \n- Number of households (approx.): \n- Briefly describe your need: \n\nThank you.';
+          var url = 'https://mail.google.com/mail/?view=cm&fs=1&to=techhavenglobalservices@gmail.com&su=' + encodeURIComponent('Bring this to my community [' + trackingId + ']') + '&body=' + encodeURIComponent(body);
+          window.open(url, '_blank');
+        });
+      }
+      // Hero slider
+      var heroSlides = [
+        ['Bright light.', 'Rechargeable power.', 'Every night.'],
+        ['Power when you need it.', 'Recharge by day.', 'Light all night.'],
+        ['No more darkness.', 'Solar-charged bulbs.', 'Safe, affordable light.']
+      ];
+      var heroIndex = 0;
+      var heroEl = document.querySelector('.hero-slider');
+      var h1 = document.getElementById('heroLine1');
+      var h2 = document.getElementById('heroLine2');
+      var h3 = document.getElementById('heroLine3');
+      if (heroEl && h1 && h2 && h3) {
+        setInterval(function() {
+          heroEl.classList.add('is-fading');
+          setTimeout(function() {
+            heroIndex = (heroIndex + 1) % heroSlides.length;
+            h1.textContent = heroSlides[heroIndex][0];
+            h2.textContent = heroSlides[heroIndex][1];
+            h3.textContent = heroSlides[heroIndex][2];
+            heroEl.classList.remove('is-fading');
+          }, 400);
+        }, 3500);
+      }
+    })();
+  </script>
+</body>
+</html>
