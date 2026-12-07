@@ -31,7 +31,7 @@ npx serve .
 ```
 
 ### Option 3: VS Code Live Server
-Use the “Live Server” extension and open `index.html`.
+Use the "Live Server" extension and open `index.html`.
 
 ## Project structure
 
